@@ -2,5 +2,5 @@
 #include "utils.h"
 
 void printWelcome() {
-    std::cout << "Welcome to Calculator v1.0" << std::endl;
+    std::cout << "Welcome to Calculator Version 1.0" << std::endl;
 }
